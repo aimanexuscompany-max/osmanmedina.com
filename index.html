@@ -1,0 +1,452 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Osman Medina · Founder & Operator</title><meta name="description" content="I build businesses from zero to the bottom line: the brand, the marketing, the operation and the software. Founder of TuGanga and Restrue."><link rel="canonical" href="https://osmanmedina.com/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" hreflang="en" href="https://osmanmedina.com/"><link rel="alternate" hreflang="es" href="https://osmanmedina.com/es/"><link rel="alternate" hreflang="x-default" href="https://osmanmedina.com/"><meta property="og:type" content="website"><meta property="og:url" content="https://osmanmedina.com/"><meta property="og:title" content="Osman Medina · Founder & Operator"><meta property="og:description" content="I build businesses from zero to the bottom line: the brand, the marketing, the operation and the software. Founder of TuGanga and Restrue."><meta property="og:image" content="https://osmanmedina.com/img/og.jpg"><meta name="twitter:card" content="summary_large_image"><script>try{if(!localStorage.getItem('idioma')&&/^es/i.test(navigator.language))location.replace('/es/')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Marca «From zero to the bottom line». Composición simétrica y centrada (referente: victorheras.com, elegido por Osman):
+   nombre completo arriba + tríptico frase | retrato | cifras · cada sección abre igual (doble raya + título centrado) · UNA tarjeta que se repite ·
+   6 tamaños de letra · espacios en escala de 8 · profundidad solo con fondos planos (sin sombras) · cierra con el retrato. */
+:root{
+ --ink:#111111;--paper:#ffffff;--amb:#E8A820;--mut:#5b5e64;--rule:#e4e4e1;--soft:#f4f3f0;--teal:#1f7a6b;--mutd:#a9acb3;
+ --sans:Archivo,system-ui,-apple-system,sans-serif;--mono:"Geist Mono",ui-monospace,monospace;
+ --t-xs:13px;--t-sm:15px;--t-base:18px;--t-lg:24px;--t-xl:40px;--t-2xl:clamp(44px,6vw,72px);
+ --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px;--s8:128px;
+ --g:24px;--ancho:1120px}
+@media (min-width:900px){:root{--g:48px}}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:var(--t-base);line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%;height:auto}
+.w{max-width:calc(var(--ancho) + 2 * var(--g));margin:0 auto;padding-left:var(--g);padding-right:var(--g)}
+.mono{font-family:var(--mono);font-size:var(--t-xs);line-height:1.5;color:var(--mut)}
+.dr{display:block;height:4px;border-top:5px solid var(--amb);border-bottom:5px solid var(--amb);box-sizing:content-box}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.oscuro :focus-visible,.v-teal :focus-visible{outline-color:#fff}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);min-height:52px;padding:0 var(--s3);background:var(--ink);color:#fff;font-weight:600;font-size:var(--t-sm);border:2px solid var(--ink);transition:background .15s,color .15s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn.lt{background:#fff;color:var(--ink);border-color:#fff}.btn.lt:hover{background:transparent;color:#fff}
+.ul{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:var(--t-sm);border-bottom:2px solid currentColor}
+.acts{display:flex;gap:var(--s3);align-items:center;justify-content:center;flex-wrap:wrap}
+
+h2{font-weight:900;font-stretch:76%;font-size:var(--t-2xl);line-height:.92;letter-spacing:-.01em;text-wrap:balance}
+h2 em{font-style:normal;color:#8c8f95}
+h3{font-weight:900;font-stretch:76%;font-size:var(--t-xl);line-height:1;letter-spacing:-.01em}
+
+/* Cada sección abre igual */
+.sec{padding-top:var(--s8)}
+.cab{text-align:center;max-width:820px;margin:0 auto var(--s6)}
+.cab .dr{width:56px;margin:0 auto var(--s3)}
+.cab .mono{display:block;margin-bottom:var(--s2)}
+.cab .intro{color:var(--mut);max-width:34em;margin:var(--s3) auto 0}
+
+/* NAV simétrico: enlaces | marca | enlaces */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px}
+.nav ul{display:flex;align-items:center;gap:var(--s4);list-style:none;font-size:var(--t-sm);font-weight:500}
+.nav ul.d{justify-content:flex-end}
+.nav ul a{display:inline-flex;min-height:44px;align-items:center}
+.lk{display:flex;align-items:center;gap:12px;min-height:44px;justify-self:center}.lk svg{width:32px;height:32px}
+.lk b{font-weight:850;font-stretch:80%;font-size:20px;white-space:nowrap}
+.nav .lang{min-width:44px;justify-content:center;border:1px solid var(--rule)}
+.nav .btn{min-height:44px;padding:0 var(--s2)}.nav .btn .sh{display:none}
+
+/* HERO propio: nombre completo arriba; debajo un tríptico simétrico: frase | retrato | cifras, sobre la doble raya */
+.hero{position:relative;padding-top:var(--s4)}
+.hero .kicker{text-align:center}
+.hero .nombre{text-align:center;font-weight:900;font-stretch:75%;font-size:min(13.6vw,190px);line-height:.82;letter-spacing:-.035em;white-space:nowrap;margin-top:var(--s2)}
+.trip{display:grid;grid-template-columns:1fr auto 1fr;grid-template-areas:"izq foto der";align-items:end;column-gap:var(--s4);margin-top:var(--s3)}
+.izq{grid-area:izq;padding-bottom:var(--s6)}
+.der{grid-area:der;padding-bottom:var(--s6)}
+.foto{grid-area:foto;display:flex;justify-content:center}
+.foto img{height:min(calc(100svh - 330px),620px);min-height:440px;width:auto;max-width:none}
+.tesis-t{font-size:var(--t-lg);line-height:1.3;font-weight:500;letter-spacing:-.01em;max-width:15em}
+.izq .acts{justify-content:flex-start;margin-top:var(--s4)}
+.stats{display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:var(--s3)}
+.stats div{width:100%;max-width:240px;padding-top:var(--s2);border-top:1px solid var(--rule)}
+.stats b{display:block;font-weight:900;font-stretch:76%;font-size:var(--t-xl);line-height:1;font-variant-numeric:tabular-nums}
+.stats span{display:block;font-size:var(--t-sm);color:var(--mut);margin-top:var(--s1)}
+.bottomline{position:absolute;left:0;right:0;bottom:0;z-index:3;transform-origin:center;animation:linea 1.2s cubic-bezier(.7,0,.2,1) .3s both}
+@keyframes linea{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* MARCAS */
+.marcas{padding-top:var(--s7)}
+.marcas .mono{text-align:center;margin-bottom:var(--s4)}
+.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s4);list-style:none;max-width:900px;margin:0 auto;align-items:center}
+.logos li{display:flex;justify-content:center;align-items:center;height:56px}
+.logos img{max-height:44px;max-width:80%;width:auto;filter:grayscale(1) contrast(1.1)}
+.logos .txt{display:flex;align-items:center;gap:10px;font-weight:800;font-stretch:85%;font-size:var(--t-lg);color:#2b2c2f;filter:grayscale(1)}
+.logos .txt img{height:34px;max-height:34px}
+
+/* LA TARJETA: una sola, se repite (texto a la izquierda, visual a la derecha) */
+.tarjeta{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);min-height:800px}
+.tarjeta+.tarjeta{margin-top:var(--s4)}
+.tx{padding:var(--s6) var(--s5);display:flex;flex-direction:column}
+.tx .ident{display:flex;align-items:center;gap:var(--s2)}
+.tx .ident img{height:40px;width:auto}
+.tx .meta{margin-top:var(--s2)}
+.tx h4{font-family:var(--mono);font-weight:500;font-size:var(--t-xs);color:var(--mut);margin:var(--s4) 0 var(--s1)}
+.tx p{color:#2a2b2f}
+.total{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:auto;padding-top:var(--s4)}
+.total b{display:inline-block;font-weight:900;font-stretch:76%;font-size:var(--t-xl);line-height:1;font-variant-numeric:tabular-nums;padding-bottom:var(--s1);border-bottom:9px double var(--amb)}
+.total span{display:block;font-size:var(--t-sm);color:var(--mut);margin-top:var(--s1)}
+.fuente{margin-top:var(--s3)}
+.vis{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;min-width:0}
+.vis>img.cub,.vis>picture>img.cub{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.navb img{height:auto}
+.v-verde{background:#13302E}.v-verde img{position:absolute;top:var(--s5);bottom:var(--s5);left:var(--s5);right:var(--s5);width:calc(100% - 2 * var(--s5));height:calc(100% - 2 * var(--s5));object-fit:contain}
+.v-claro{background:#e9e8e4;padding:var(--s5)}
+.v-teal{background:var(--teal);flex-direction:column;gap:var(--s2);padding:var(--s5) var(--s3)}
+.v-negro{background:#111;padding:var(--s5)}
+
+/* Historia: misma tarjeta, con el video */
+.relato p+p{margin-top:var(--s3)}
+.relato p:first-of-type{font-size:var(--t-lg);line-height:1.4;color:var(--ink);margin-top:var(--s3)}
+.relato strong{font-weight:700;color:var(--ink)}
+.v-negro video{width:auto;height:100%;max-height:600px;aspect-ratio:9/16;object-fit:contain;background:#111}
+.v-negro{flex-direction:column;gap:var(--s2)}
+.v-negro .mono{color:var(--mutd);text-align:center;max-width:300px}
+.crono{display:grid;grid-template-columns:repeat(5,1fr);margin-top:var(--s4)}
+.crono div{text-align:center;padding:var(--s3) var(--s2);border-top:2px solid var(--ink)}
+.crono b{display:block;font-weight:900;font-stretch:76%;font-size:var(--t-xl);line-height:1}
+.crono span{display:block;font-size:var(--t-sm);color:#33353a;margin-top:var(--s1)}
+
+/* TuGanga: navegador */
+.navb{width:100%;background:#fff;border:1px solid #d6d6d2}
+.navb .bar{display:flex;align-items:center;gap:6px;padding:10px 12px;border-bottom:1px solid #e6e6e2}
+.navb .bar i{width:9px;height:9px;border-radius:50%;background:#d6d6d2}
+.navb .bar span{margin-left:10px;font-family:var(--mono);font-size:12px;color:var(--mut)}
+.navb img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+
+.v-tg{background:#151515;flex-direction:column;gap:var(--s3);padding:var(--s5)}
+.chat{width:100%;background:#fff;padding:var(--s3);font-size:var(--t-sm)}
+.chat .lb{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--mut);padding-bottom:var(--s1);margin-bottom:var(--s2);border-bottom:1px solid var(--rule)}
+.msg{padding:10px 12px;line-height:1.4}
+.msg.u{background:var(--ink);color:#fff;margin-left:auto;width:fit-content;max-width:88%}
+.msg.a{background:var(--soft);margin-top:var(--s1);max-width:88%}
+.prev{margin-top:var(--s1);border:1px solid var(--rule);display:grid;grid-template-columns:48px 1fr auto;gap:12px;padding:10px;align-items:center}
+.prev .th{aspect-ratio:1;background:#2b2b2b;display:grid;place-items:center;color:var(--amb);font-weight:900;font-size:20px}
+.prev b{display:block;font-size:14px}.prev small{font-family:var(--mono);font-size:12px;color:var(--mut)}
+.prev .pub{background:var(--amb);color:#111;font-weight:700;padding:8px 14px;font-size:14px}
+/* Restrue: demo */
+.demo{display:flex;justify-content:center}
+.tel{width:236px;max-width:100%;border-radius:40px;background:#0d0d0d;padding:9px}
+.scr{position:relative;height:440px;background:#f5f3ee;border-radius:32px;overflow:hidden;font-family:-apple-system,"SF Pro Text",Archivo,sans-serif;color:#111}
+.st{display:flex;justify-content:space-between;font-size:12px;font-weight:600;padding:14px 22px 0}
+.vw{position:absolute;inset:40px 0 0;padding:8px 14px;transition:opacity .4s,transform .4s}
+.demo:not([data-step="1"]) .v1,.demo:not([data-step="2"]) .v2,.demo:not([data-step="3"]) .v3{opacity:0;transform:translateY(8px);pointer-events:none}
+.scr h5{font-size:19px;letter-spacing:-.02em;line-height:1.1}.fecha{font-size:12px;color:#5d5f63;margin:3px 0 12px}
+.c{background:#fff;border-radius:14px;padding:11px 12px;margin-bottom:8px}
+.c small{display:block;font-size:9.5px;font-weight:600;letter-spacing:.06em;color:#5d6470}
+.c b{display:block;font-size:16px;margin-top:4px}
+.c .r{display:flex;justify-content:space-between;font-size:13.5px;margin-top:7px}.c .r em{font-style:normal;color:#8a5a00;font-weight:600}
+.scan{display:flex;align-items:center;justify-content:center;margin-top:10px;background:var(--teal);color:#fff;font-weight:600;border-radius:12px;padding:13px;font-size:15px;border:0;width:100%;font-family:inherit;cursor:pointer}
+.factura{background:#fffefa;border-radius:6px;padding:12px;border:1px solid #e3e0d8;position:relative;overflow:hidden;margin-top:6px;font-size:12px}
+.factura .h{display:flex;justify-content:space-between;font-weight:700;font-size:12.5px;border-bottom:1px solid #222;padding-bottom:6px;margin-bottom:4px}
+.factura .l{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #ddd}
+.factura .l span:last-child{color:#5f6166}
+.barra{position:absolute;left:0;right:0;height:40px;background:linear-gradient(180deg,rgba(31,122,107,0),rgba(31,122,107,.28),rgba(31,122,107,0));top:-44px}
+.demo[data-step="2"] .barra{animation:barrer 1.6s ease-in-out infinite}
+@keyframes barrer{from{top:-44px}to{top:100%}}
+.ok{font-weight:600;color:var(--teal);font-size:13px;margin-top:8px}
+.preg{background:#dfe6e2;color:#1f6a5c;font-weight:600;text-align:center;border-radius:12px;padding:11px;font-size:13.5px}
+.pasos{display:none;gap:var(--s1);justify-content:center;flex-wrap:wrap}.js .pasos{display:flex}
+.pasos button{font-family:var(--mono);font-size:12.5px;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.5);padding:0 12px;min-height:44px;cursor:pointer}
+.pasos button[aria-pressed="true"]{background:#fff;color:var(--teal);border-color:#fff}
+.v-teal .mono{color:#fff;text-align:center;max-width:300px}
+
+/* Tres y cuatro tarjetas iguales */
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4);margin-top:var(--s4)}
+.mini{background:var(--soft);padding:var(--s4)}
+.mini b{display:block;font-weight:800;font-stretch:85%;font-size:var(--t-lg);margin:var(--s1) 0}
+.mini p{color:#33353a;font-size:var(--t-sm)}
+.cuad{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4)}
+.cuad>*{display:flex;flex-direction:column;background:var(--soft);padding:var(--s5)}
+.cuad h3{font-size:var(--t-xl)}
+.cuad p{color:#33353a;margin-top:var(--s2)}
+.cuad .pr{font-family:var(--mono);font-size:var(--t-xs);color:var(--ink);margin-top:auto;padding-top:var(--s4);display:flex;align-items:center;gap:var(--s2)}
+.cuad .pr::before{content:"";width:28px;height:2px;border-top:3px solid var(--amb);border-bottom:3px solid var(--amb);flex:none}
+a.card{transition:background .15s}
+a.card:hover{background:#ebeae6}
+a.card .pr i{font-style:normal;margin-left:auto;display:inline-grid;place-items:center;width:44px;height:44px;border:2px solid var(--ink)}
+a.card .pr::before{display:none}
+a.card:hover .pr i{background:var(--ink);color:#fff}
+
+/* Frase */
+.frase{text-align:center;max-width:860px;margin:0 auto}
+.frase .dr{width:56px;margin:0 auto var(--s4)}
+.frase blockquote{font-weight:900;font-stretch:76%;font-size:clamp(28px,3.6vw,var(--t-xl));line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+.frase blockquote em{font-style:normal;color:#8c8f95}
+.frase p{color:var(--mut);margin-top:var(--s3);font-size:var(--t-sm)}
+
+/* CIERRE: oscuro, con el retrato (cierra como abre) */
+footer{margin-top:var(--s8);position:relative;text-align:center;overflow:hidden}
+.oscuro{background:var(--ink);color:#fff}
+footer .arriba{padding-top:var(--s8);position:relative;z-index:2}
+footer h2{font-size:clamp(64px,11vw,160px);color:#fff}
+footer .lead{color:#c9cbd0;font-size:var(--t-lg);max-width:24em;margin:var(--s3) auto 0}
+footer .acts{margin-top:var(--s5)}
+.correo{display:flex;justify-content:center;align-items:center;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s4)}
+.correo code{font-family:var(--mono);font-size:var(--t-base);color:#fff;border-bottom:2px solid var(--amb);padding-bottom:4px;user-select:all}
+.copiar{display:none;font-family:var(--mono);font-size:var(--t-xs);background:transparent;color:#fff;border:1px solid #45474d;min-height:44px;padding:0 var(--s2);cursor:pointer}.js .copiar{display:inline-flex;align-items:center}
+#aviso{color:var(--mutd);min-height:20px;margin-top:var(--s1)}
+footer .retrato{display:block;margin:var(--s5) auto 0;height:min(64svh,620px);width:auto;max-width:none;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 98%);mask-image:linear-gradient(to bottom,#000 62%,transparent 98%)}
+.base{position:relative;z-index:2;background:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:var(--s2);flex-wrap:wrap;padding:var(--s3) var(--g) var(--s4);max-width:calc(var(--ancho) + 2 * var(--g));margin:0 auto;border-top:1px solid #2c2d31}
+.base .mono{color:var(--mutd)}
+.prensa{display:flex;gap:var(--s3);align-items:center;flex-wrap:wrap;font-size:var(--t-sm)}
+.prensa a,.prensa span.b{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+footer>.dr{position:relative;z-index:2}
+
+/* TABLETA */
+@media (max-width:999px){
+ .trip{grid-template-columns:1fr;grid-template-areas:"foto" "izq" "der";column-gap:0}
+ .foto img{height:auto;width:min(60%,380px);min-height:0}
+ .izq{text-align:center;padding:var(--s5) 0 0}.tesis-t{margin:0 auto;max-width:22em}.izq .acts{justify-content:center}
+ .der{padding-bottom:var(--s6)}
+ .stats{flex-direction:row;align-items:stretch;text-align:center;gap:0;margin-top:var(--s5);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+ .stats div{max-width:none;border-top:0;padding:var(--s3) var(--s2)}.stats div+div{border-left:1px solid var(--rule)}
+ .bottomline{display:none}.foto{border-bottom:9px double var(--amb)}
+}
+@media (max-width:1099px){
+ .tarjeta{min-height:0}
+ .tx{padding:var(--s5) var(--s4)}
+
+}
+@media (max-width:899px){
+ .nav .w{grid-template-columns:auto 1fr}.nav ul.i{display:none}.lk{justify-self:start}
+ .nav ul.d{gap:var(--s1)}.nav ul.d li.x{display:none}.nav .btn .lg{display:none}.nav .btn .sh{display:inline}
+ .sec{padding-top:var(--s7)}
+ .tarjeta{grid-template-columns:1fr}
+ .vis{order:-1;aspect-ratio:4/3}
+ .v-teal,.v-negro,.v-tg{aspect-ratio:auto}
+ .v-negro video{height:auto;width:min(100%,320px)}
+ .crono{grid-template-columns:1fr}
+ .crono div{display:grid;grid-template-columns:96px 1fr;text-align:left;align-items:baseline;padding:var(--s2) 0;border-top:1px solid var(--rule)}
+ .crono div:first-child{border-top:2px solid var(--ink)}
+ .crono b{font-size:var(--t-lg)}.crono span{margin:0}
+ .tres,.cuad{grid-template-columns:1fr}
+}
+/* TELÉFONO: nombre arriba, retrato debajo */
+@media (max-width:699px){
+ .hero{padding-top:var(--s3)}
+ .hero .nombre{white-space:normal;font-size:23vw}
+ .foto img{width:min(80%,340px)}
+ .stats b{font-size:30px}.stats span{font-size:var(--t-xs)}.stats div{padding:var(--s2) var(--s1)}
+ .logos{grid-template-columns:1fr 1fr;row-gap:var(--s3)}
+ .tx{padding:var(--s4) var(--s3)}
+ .v-verde{aspect-ratio:1/1}.v-tg{padding:var(--s3)}
+ .prev{grid-template-columns:48px 1fr}.prev .pub{grid-column:1/-1;text-align:center}.chat .lb span:last-child{display:none}
+ .total{gap:var(--s2)}
+ .cuad>*{padding:var(--s4)}
+ .base{justify-content:center;text-align:center}
+}
+@media (max-width:370px){.nav .lk b{display:none}.total b{font-size:32px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<header class="nav"><div class="w">
+ <ul class="i"><li><a href="#story">Story</a></li><li><a href="#work">Work</a></li><li><a href="#bring">What I bring</a></li></ul>
+ <a class="lk" href="#top" aria-label="Osman Medina, home"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#111" fill-rule="evenodd" d="M25 8a17 17 0 0 1 17 17v34a17 17 0 0 1-34 0V25A17 17 0 0 1 25 8Zm0 12a5.5 5.5 0 0 0-5.5 5.5v33a5.5 5.5 0 0 0 11 0v-33A5.5 5.5 0 0 0 25 20Z"/><path fill="#111" d="M48 76V8h14l8 34 8-34h14v68H81V36l-7 29h-8l-7-29v40Z"/><rect x="8" y="83" width="84" height="5" fill="#E8A820"/><rect x="8" y="92" width="84" height="5" fill="#E8A820"/></svg><b>Osman Medina</b></a>
+ <ul class="d"><li class="x"><a href="#looking">Looking for</a></li><li><a class="lang" href="/es/" onclick="try{localStorage.setItem('idioma','es')}catch(e){}" lang="es" aria-label="Versión en español">ES</a></li><li><a class="btn" href="#contact"><span class="lg">Partner with me</span><span class="sh">Let's talk</span></a></li></ul>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-label="Osman Medina"><div class="w">
+ <p class="mono kicker">Operator · Marketer · Builder</p>
+ <h1 class="nombre">Osman Medina</h1>
+ <div class="trip">
+  <div class="izq">
+   <p class="tesis-t">I build businesses from zero to the bottom line: the brand, the marketing, the operation and the software.</p>
+   <div class="acts"><a class="btn" href="#contact">Partner with me <span aria-hidden="true">→</span></a><a class="ul" href="#work">See the work</a></div>
+  </div>
+  <div class="foto"><img src="/img/osman-retrato.webp" alt="Osman Medina" width="907" height="1269" fetchpriority="high"></div>
+  <div class="der"><div class="stats">
+   <div><b>1M+</b><span>combined followers, grown without paid ads</span></div>
+   <div><b>2</b><span>restaurants turned around</span></div>
+   <div><b>75K+</b><span>listings published on TuGanga</span></div>
+  </div></div>
+ </div>
+</div><i class="dr bottomline" aria-hidden="true"></i></section>
+
+<div class="marcas"><div class="w">
+ <p class="mono">Brands I've built and run</p>
+ <ul class="logos">
+  <li><img src="/img/logos/tuganga.png" alt="TuGanga" width="240" height="240"></li>
+  <li><img src="/img/logos/mango.png" alt="Mango Latino Grill" width="420" height="176"></li>
+  <li><img src="/img/logos/cuban.png" alt="The Cuban Diner" width="360" height="166"></li>
+  <li><span class="txt"><img src="/img/logos/restrue.svg" alt="" width="34" height="34">Restrue</span></li>
+ </ul>
+</div></div>
+
+<section class="sec" id="story"><div class="w">
+ <div class="cab"><i class="dr"></i><span class="mono">Story</span><h2>Started from zero. <em>Twice.</em></h2></div>
+ <article class="tarjeta">
+  <div class="tx relato">
+   <span class="mono">2014 — today</span>
+   <p>In 2014, at 22 and in the middle of Venezuela's crisis, I had a few things at home to sell. The first were watches I had brought from China myself. I posted them on Instagram under a name that stuck: <strong>TuGanga</strong>. Then I started selling other people's things on commission, and the account kept growing.</p>
+   <p>Years later I started over in the United States, <strong>working as a server</strong>. Two months before the pandemic, I bought a restaurant that was nearly bankrupt. While others closed, we started free delivery and kept going.</p>
+   <p>Today I lead <strong>two restaurants in Georgia</strong> and their teams, I rebuilt TuGanga from scratch, and I'm building <strong>Restrue</strong>: the software I needed as an owner.</p>
+  </div>
+  <figure class="vis v-negro">
+   <video controls playsinline preload="none" poster="/img/guasacaca-22.jpg" width="540" height="960"><source src="/img/guasacaca-22.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="/img/guasacaca-22.en.vtt" default></video>
+   <figcaption class="mono">How TuGanga started, told on Guasacaca House (Nov 2026). In Spanish, with English captions.</figcaption>
+  </figure>
+ </article>
+ <div class="crono">
+  <div><b>2014</b><span>TuGanga, from an Instagram account</span></div>
+  <div><b>2019</b><span>Adam's Grooming Club, online store. Sold in 2022</span></div>
+  <div><b>2019</b><span>Mango Latino Grill, Lawrenceville</span></div>
+  <div><b>2023</b><span>The Cuban Diner, Marietta</span></div>
+  <div><b>2026</b><span>Restrue, AIMA Nexus and the new TuGanga</span></div>
+ </div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+ <div class="cab"><i class="dr"></i><span class="mono">Work</span><h2>Four businesses. <em>One bottom line.</em></h2>
+  <p class="intro">Two I bought and rebuilt. Two I built from nothing. The method is the same: read the numbers, build the brand, standardize the operation, then build software to support it.</p></div>
+
+ <article class="tarjeta">
+  <div class="tx">
+   <div class="ident"><img src="/img/logos/mango.png" alt="" width="420" height="176"></div>
+   <h3 style="margin-top:var(--s3)">Mango Latino Grill</h3><p class="mono meta">Lawrenceville, GA · Since 2019 · Owner-operator</p>
+   <h4>What I found</h4><p>A Latin restaurant with history, nearly bankrupt, with no brand and no systems. We took it over two months before the pandemic.</p>
+   <h4>What I built</h4><p>A remodel and a new identity. Standard recipes and daily processes. Free delivery while others closed. Our own customer database with email and SMS, an ordering app with loyalty points, and catering.</p>
+   <div class="total"><div><b>3×+</b><span>sales compared with when we took it over</span></div><div><b>4.8★</b><span>catering rating on ezCater</span></div></div>
+   <p class="mono fuente">Sales: my own figures. Also 4.4★ with 900+ Google reviews (Oct 2026).</p>
+  </div>
+  <div class="vis"><picture><source media="(min-width:900px)" srcset="/img/mango-mesa-v.jpg" width="1000" height="1333"><img class="cub" src="/img/mango-mesa.jpg" alt="Venezuelan dishes at Mango Latino Grill" width="1400" height="1050" loading="lazy"></picture></div>
+ </article>
+
+ <article class="tarjeta">
+  <div class="tx">
+   <div class="ident"><img src="/img/logos/cuban.png" alt="" width="360" height="166"></div>
+   <h3 style="margin-top:var(--s3)">The Cuban Diner</h3><p class="mono meta">Marietta, GA · Since 2023 · Owner-operator</p>
+   <h4>What I found</h4><p>A Cuban restaurant with no brand identity, no recipes or processes, and a run-down look.</p>
+   <h4>What I built</h4><p>A brand people recognize: colors, typography and a voice, "The Real Cuban". Recipes, processes and systems behind it. Reservations, an app with loyalty points, catering and live salsa nights.</p>
+   <div class="total"><div><b>+25%</b><span>estimated sales growth since we took over</span></div><div><b>5.0★</b><span>catering rating on ezCater</span></div></div>
+   <p class="mono fuente">Also 4.5★ with about 1,000 Google reviews (Oct 2026).</p>
+  </div>
+  <div class="vis v-verde"><img src="/img/cuban-campana.jpg" alt="The Real Cuban campaign post for The Cuban Diner, with a Cuban sandwich" width="900" height="1125" loading="lazy"></div>
+ </article>
+
+ <article class="tarjeta">
+  <div class="tx">
+   <div class="ident"><img src="/img/logos/tuganga.png" alt="" width="240" height="240"></div>
+   <h3 style="margin-top:var(--s3)">TuGanga</h3><p class="mono meta">Venezuela · Since 2014 · Founder</p>
+   <h4>What I found</h4><p>2014. A crisis, a few things to sell at home and an Instagram account.</p>
+   <h4>What I built</h4><p>Six brands by category, grown to over a million followers without paid ads. A marketplace that I rebuilt from scratch in 2026 for web, iPhone and Android. And a new front door: people can search and publish on TuGanga from inside ChatGPT and Claude.</p>
+   <div class="total"><div><b>1M+</b><span>combined followers across six accounts</span></div><div><b>75,000+</b><span>listings published since 2014</span></div></div>
+   <p class="mono fuente">TuGanga database and Instagram, Dec 2026. Also 42,000+ accounts and 13,000+ car prices tracked since 2019.</p>
+  </div>
+  <div class="vis v-tg"><div class="navb"><div class="bar"><i></i><i></i><i></i><span>tuganga.com</span></div><img src="/img/tuganga.jpg" alt="TuGanga home page with featured classified listings, prices blurred" width="1280" height="800" loading="lazy"></div>
+   <div class="chat" lang="es" aria-label="Example: publishing on TuGanga from an AI assistant">
+    <div class="lb"><span>Illustrative example · AI assistant</span><span>TuGanga</span></div>
+    <p class="msg u">Quiero vender mi moto. ¿Me ayudas a publicarla?</p>
+    <p class="msg a">Claro. Ya tengo la marca, el modelo, el año y tus fotos. Esta es la vista previa:</p>
+    <div class="prev"><div class="th">G</div><div><b>Moto · Valencia</b><small>4 fotos · revisada por una persona</small></div><div class="pub">Publicar</div></div>
+   </div>
+ </article>
+
+ <article class="tarjeta">
+  <div class="tx">
+   <div class="ident"><img src="/img/logos/restrue.svg" alt="" width="40" height="40"></div>
+   <h3 style="margin-top:var(--s3)">Restrue</h3><p class="mono meta">Georgia · Since 2026 · Founder · In beta</p>
+   <h4>What I found</h4><p>My own two restaurants: piles of supplier invoices and no quick way to see what had gone up in price.</p>
+   <h4>What I built</h4><p>Take a photo of an invoice and Restrue reads it, learns each supplier, flags price increases and answers questions about your own numbers. In use at my two restaurants. The iPhone app is in the App Store.</p>
+   <div class="total"><div><b>2,000+</b><span>invoices logged at my restaurants</span></div><div><b>2</b><span>restaurants using it today</span></div></div>
+   <p class="mono fuente">Restrue, Nov 2026. Looking for pilot restaurants.</p>
+  </div>
+  <div class="vis v-teal">
+   <div class="demo" data-step="3" id="demo"><div class="tel" lang="es"><div class="scr">
+    <div class="st"><span>9:41</span><span aria-hidden="true">●●● ◔</span></div>
+    <div class="vw v1" inert aria-hidden="true"><h5>Mango Latino Grill</h5><p class="fecha">Martes, 27 de octubre</p>
+     <div class="c"><small>POR APROBAR</small><b>1 factura</b></div>
+     <div class="c"><small>ESTA SEMANA</small><b>12 facturas leídas</b></div>
+     <button class="scan" type="button" data-ir="2">Escanear factura</button></div>
+    <div class="vw v2" inert aria-hidden="true"><h5>Leyendo la factura…</h5>
+     <div class="factura"><div class="h"><span>Carnes del Sur</span><span>Factura</span></div>
+      <div class="l"><span>Pierna de cerdo</span><span>40 lb</span></div><div class="l"><span>Pollo entero</span><span>6 cajas</span></div><div class="l"><span>Aguacate Hass</span><span>2 cajas</span></div><div class="l"><span>Plátano verde</span><span>3 cajas</span></div><div class="l"><span>Cebolla blanca</span><span>50 lb</span></div><div class="l"><span>Queso blanco</span><span>20 lb</span></div>
+      <i class="barra"></i></div></div>
+    <div class="vw v3"><h5>Factura guardada</h5><p class="ok">✓ 6 productos leídos · proveedor reconocido</p>
+     <div class="c" style="margin-top:10px"><small>SUBIERON DE PRECIO</small><div class="r"><span>Pierna de cerdo</span><em>+12 %</em></div><div class="r"><span>Aguacate Hass</span><em>+9 %</em></div></div>
+     <div class="c"><small>SIN CAMBIOS</small><div class="r"><span>4 productos</span><span>—</span></div></div>
+     <div class="preg">Pregúntale a Restrueclaw</div></div>
+   </div></div></div>
+   <div class="pasos" role="group" aria-label="Demo steps"><button type="button" data-ir="1">1 · Scan</button><button type="button" data-ir="2">2 · Read</button><button type="button" data-ir="3" aria-pressed="true">3 · Act</button></div>
+   <p class="mono">Illustrative demo of the real app flow (Spanish UI), with sample data and no amounts.</p>
+  </div>
+ </article>
+
+ <div class="tres">
+  <div class="mini"><span class="mono">2026</span><b>AIMA Nexus</b><p>Automation and digital marketing services for businesses: CRM pipelines, email and SMS sequences, and AI chat and voice agents. Closed this year; the know-how stays.</p></div>
+  <div class="mini"><span class="mono">2019 – 2022</span><b>Adam's Grooming Club</b><p>An online beard-care store. Started it and sold it.</p></div>
+  <div class="mini"><span class="mono">On pause</span><b>Un Pana en Georgia</b><p>A community about life in Georgia, close to 10,000 followers.</p></div>
+ </div>
+</div></section>
+
+<section class="sec" id="bring"><div class="w">
+ <div class="cab"><i class="dr"></i><span class="mono">What I bring</span><h2>The whole business, <em>not one department.</em></h2></div>
+ <div class="cuad">
+  <div><h3>Operations</h3><p>Building and leading teams: hiring, training, recipes, quality and costs, in two restaurants with different concepts.</p><span class="pr">2 restaurants, owner-operated</span></div>
+  <div><h3>Marketing & growth</h3><p>Brand, content, promotions, email and SMS, delivery, catering and direct ordering.</p><span class="pr">1M+ combined followers, no paid ads</span></div>
+  <div><h3>Product & AI</h3><p>From idea to the App Store: a marketplace, AI that reads invoices, assistants that publish listings, automations for other businesses.</p><span class="pr">TuGanga · Restrue · AIMA Nexus</span></div>
+  <div><h3>Finance & deals</h3><p>Accounting and business management: cash flow, valuation, and buying and rebuilding businesses.</p><span class="pr">2 acquisitions · 1 sale</span></div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="w"><div class="frase">
+ <i class="dr"></i>
+ <blockquote>My accounting degree gave me the foundation to manage and run companies: <em>reading a business through its numbers, and trusting what can be proven.</em></blockquote>
+ <p>Degree in Public Accounting, Universidad Rafael Urdaneta (Venezuela). Outside the businesses I study markets, economics and long-term investing. Bilingual, Spanish and English.</p>
+</div></div></section>
+
+<section class="sec" id="looking"><div class="w">
+ <div class="cab"><i class="dr"></i><span class="mono">What I'm looking for</span><h2>Every business here was built with a team. <em>The next stage needs new partners.</em></h2></div>
+ <div class="cuad">
+  <a class="card" href="mailto:hola@osmanmedina.com?subject=Technical%20partner"><h3>A technical partner</h3><p>Product and security experience, to take Restrue from beta to market.</p><span class="pr">Email me <i aria-hidden="true">→</i></span></a>
+  <a class="card" href="mailto:hola@osmanmedina.com?subject=Commercial%20partner%20%C2%B7%20TuGanga"><h3>A commercial partner</h3><p>Someone on the ground to grow TuGanga across Venezuela.</p><span class="pr">Email me <i aria-hidden="true">→</i></span></a>
+  <a class="card" href="mailto:hola@osmanmedina.com?subject=Vision%20and%20capital"><h3>Vision and capital</h3><p>Partners with operating experience and a long-term view.</p><span class="pr">Email me <i aria-hidden="true">→</i></span></a>
+  <a class="card" href="mailto:hola@osmanmedina.com?subject=Pilot%20restaurant%20%C2%B7%20Restrue"><h3>Pilot restaurants</h3><p>Owners who want to try Restrue in their own kitchen.</p><span class="pr">Email me <i aria-hidden="true">→</i></span></a>
+ </div>
+</div></section>
+</main>
+
+<footer class="oscuro" id="contact">
+ <div class="arriba"><div class="w">
+  <i class="dr" style="width:56px;margin:0 auto var(--s4)"></i>
+  <h2>Let's build.</h2>
+  <p class="lead">If you build, invest, run restaurants or want to join the team, I'd like to hear from you.</p>
+  <div class="acts"><a class="btn lt" href="mailto:hola@osmanmedina.com">Email me <span aria-hidden="true">→</span></a><a class="ul" href="https://www.linkedin.com/in/osmanmedinaomana/" rel="noopener">LinkedIn</a></div>
+  <div class="correo"><code id="correo">hola@osmanmedina.com</code><button class="copiar" type="button" data-copiar>Copy</button></div>
+  <p class="mono" id="aviso" aria-live="polite"></p>
+ </div></div>
+ <img class="retrato" src="/img/osman-retrato.webp" alt="" width="907" height="1269" loading="lazy">
+ <i class="dr" aria-hidden="true"></i>
+ <div class="base">
+  <a class="lk" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="M25 8a17 17 0 0 1 17 17v34a17 17 0 0 1-34 0V25A17 17 0 0 1 25 8Zm0 12a5.5 5.5 0 0 0-5.5 5.5v33a5.5 5.5 0 0 0 11 0v-33A5.5 5.5 0 0 0 25 20Z"/><path fill="#fff" d="M48 76V8h14l8 34 8-34h14v68H81V36l-7 29h-8l-7-29v40Z"/><rect x="8" y="83" width="84" height="5" fill="#E8A820"/><rect x="8" y="92" width="84" height="5" fill="#E8A820"/></svg><b>Osman Medina</b></a>
+  <div class="prensa"><span class="mono">Featured in</span><a href="https://canvasrebel.com/meet-osman-medina-omana/" rel="noopener">CanvasRebel, 2022</a><span class="b">Guasacaca House, 2026</span></div>
+  <span class="mono">From zero to the bottom line. · © 2026</span>
+ </div>
+</footer>
+
+<script>
+// Demo de Restrue: 1 escanear → 2 leer → 3 actuar. Sin JS se ve el paso 3 (estado final).
+document.documentElement.classList.add('js');
+(function(){
+ var d=document.getElementById('demo'); if(!d) return;
+ var bs=document.querySelectorAll('.pasos button'), t=null, visto=false;
+ var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function ir(n){d.setAttribute('data-step',n);bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.ir==n?'true':'false')});d.querySelectorAll('.vw').forEach(function(v){var on=v.classList.contains('v'+n);v.inert=!on;v.setAttribute('aria-hidden',on?'false':'true')});}
+ function correr(){clearTimeout(t);ir(1);t=setTimeout(function(){ir(2);t=setTimeout(function(){ir(3)},2400)},1600);}
+ document.querySelectorAll('[data-ir]').forEach(function(b){b.addEventListener('click',function(){clearTimeout(t);var n=+b.dataset.ir;ir(n);if(n===2&&b.classList.contains('scan')){t=setTimeout(function(){ir(3)},2400)}})});
+ if(!red&&'IntersectionObserver'in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!visto){visto=true;correr();o.disconnect()}})},{threshold:.5}).observe(d)}
+})();
+// Copiar el correo
+document.querySelectorAll('[data-copiar]').forEach(function(b){b.addEventListener('click',function(){
+ var c=document.getElementById('correo').textContent;
+ (navigator.clipboard?navigator.clipboard.writeText(c):Promise.reject()).then(function(){b.textContent='Copied'},function(){var r=document.createRange();r.selectNodeContents(document.getElementById('correo'));var s=getSelection();s.removeAllRanges();s.addRange(r);document.getElementById('aviso').textContent='Selected. Press Ctrl+C or ⌘C to copy.'});
+ setTimeout(function(){b.textContent='Copy'},2000);
+})});
+</script>
+</body></html>
