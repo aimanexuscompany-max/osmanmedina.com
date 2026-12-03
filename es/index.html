@@ -6,7 +6,7 @@
 <style>
 /* Marca «From zero to the bottom line». Composición simétrica y centrada (referente: victorheras.com, elegido por Osman):
    nombre completo arriba + tríptico frase | retrato | cifras · cada sección abre igual (doble raya + título centrado) · UNA tarjeta que se repite ·
-   6 tamaños de letra · espacios en escala de 8 · profundidad solo con fondos planos (sin sombras) · cierra con el retrato. */
+   6 tamaños de letra · espacios en escala de 8 · profundidad solo con fondos planos (sin sombras) · cierra con una foto distinta a la de arriba (Osman en un restaurante, foto de Restrue). */
 :root{
  --ink:#111111;--paper:#ffffff;--amb:#E8A820;--mut:#5b5e64;--rule:#e4e4e1;--soft:#f4f3f0;--teal:#1f7a6b;--mutd:#a9acb3;
  --sans:Archivo,system-ui,-apple-system,sans-serif;--mono:"Geist Mono",ui-monospace,monospace;
@@ -78,10 +78,12 @@ h3{font-weight:900;font-stretch:76%;font-size:var(--t-xl);line-height:1;letter-s
 .logos img{max-height:44px;max-width:80%;width:auto;filter:grayscale(1) contrast(1.1)}
 .logos .txt{display:flex;align-items:center;gap:10px;font-weight:800;font-stretch:85%;font-size:var(--t-lg);color:#2b2c2f;filter:grayscale(1)}
 .logos .txt img{height:34px;max-height:34px}
+.logos a{display:flex;justify-content:center;align-items:center;width:100%;height:100%;min-height:44px}
+.logos a:hover img,.logos a:hover .txt{filter:none}
 
 /* LA TARJETA: una sola, se repite (texto a la izquierda, visual a la derecha) */
 .tarjeta{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);min-height:800px}
-.tarjeta+.tarjeta{margin-top:var(--s4)}
+.tarjeta+.tarjeta,.cuad+.tarjeta{margin-top:var(--s4)}
 .tx{padding:var(--s6) var(--s5);display:flex;flex-direction:column}
 .tx .ident{display:flex;align-items:center;gap:var(--s2)}
 .tx .ident img{height:40px;width:auto}
@@ -92,6 +94,9 @@ h3{font-weight:900;font-stretch:76%;font-size:var(--t-xl);line-height:1;letter-s
 .total b{display:inline-block;font-weight:900;font-stretch:76%;font-size:var(--t-xl);line-height:1;font-variant-numeric:tabular-nums;padding-bottom:var(--s1);border-bottom:9px double var(--amb)}
 .total span{display:block;font-size:var(--t-sm);color:var(--mut);margin-top:var(--s1)}
 .fuente{margin-top:var(--s3)}
+.enl{display:flex;flex-wrap:wrap;gap:0 var(--s3);margin-top:var(--s2)}
+.enl a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;font-size:var(--t-sm);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.enl a:hover{color:var(--teal)}
 .vis{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;min-width:0}
 .vis>img.cub,.vis>picture>img.cub{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .navb img{height:auto}
@@ -191,7 +196,8 @@ footer .acts{margin-top:var(--s5)}
 .correo code{font-family:var(--mono);font-size:var(--t-base);color:#fff;border-bottom:2px solid var(--amb);padding-bottom:4px;user-select:all}
 .copiar{display:none;font-family:var(--mono);font-size:var(--t-xs);background:transparent;color:#fff;border:1px solid #45474d;min-height:44px;padding:0 var(--s2);cursor:pointer}.js .copiar{display:inline-flex;align-items:center}
 #aviso{color:var(--mutd);min-height:20px;margin-top:var(--s1)}
-footer .retrato{display:block;margin:var(--s5) auto 0;height:min(64svh,620px);width:auto;max-width:none;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 98%);mask-image:linear-gradient(to bottom,#000 62%,transparent 98%)}
+footer .cierre{max-width:calc(960px + 2 * var(--g));margin:var(--s6) auto 0;padding:0 var(--g)}
+footer .cierre img{width:100%;-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 100%);mask-image:linear-gradient(to bottom,#000 72%,transparent 100%)}
 .base{position:relative;z-index:2;background:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:var(--s2);flex-wrap:wrap;padding:var(--s3) var(--g) var(--s4);max-width:calc(var(--ancho) + 2 * var(--g));margin:0 auto;border-top:1px solid #2c2d31}
 .base .mono{color:var(--mutd)}
 .prensa{display:flex;gap:var(--s3);align-items:center;flex-wrap:wrap;font-size:var(--t-sm)}
@@ -272,10 +278,10 @@ footer>.dr{position:relative;z-index:2}
 <div class="marcas"><div class="w">
  <p class="mono">Marcas que construí y dirijo</p>
  <ul class="logos">
-  <li><img src="/img/logos/tuganga.png" alt="TuGanga" width="240" height="240"></li>
-  <li><img src="/img/logos/mango.png" alt="Mango Latino Grill" width="420" height="176"></li>
-  <li><img src="/img/logos/cuban.png" alt="The Cuban Diner" width="360" height="166"></li>
-  <li><span class="txt"><img src="/img/logos/restrue.svg" alt="" width="34" height="34">Restrue</span></li>
+  <li><a href="https://tuganga.com" target="_blank" rel="noopener"><img src="/img/logos/tuganga.png" alt="TuGanga" width="240" height="240"></a></li>
+  <li><a href="https://mangolatinogrill.com" target="_blank" rel="noopener"><img src="/img/logos/mango.png" alt="Mango Latino Grill" width="420" height="176"></a></li>
+  <li><a href="https://thecubandiner.com" target="_blank" rel="noopener"><img src="/img/logos/cuban.png" alt="The Cuban Diner" width="360" height="166"></a></li>
+  <li><a href="https://apps.apple.com/us/app/restrue/id6827547565" target="_blank" rel="noopener"><span class="txt"><img src="/img/logos/restrue.svg" alt="" width="34" height="34">Restrue</span></a></li>
  </ul>
 </div></div>
 
@@ -314,6 +320,7 @@ footer>.dr{position:relative;z-index:2}
    <h4>Lo que construí</h4><p>Una remodelación y una identidad nueva. Recetas estándar y procesos diarios. Delivery gratis cuando otros cerraban. Base de clientes propia con correo y SMS, app de pedidos con puntos y catering.</p>
    <div class="total"><div><b>3×+</b><span>en ventas frente a cuando lo tomamos</span></div><div><b>4,8★</b><span>calificación del catering en ezCater</span></div></div>
    <p class="mono fuente">Ventas: mis propias cifras. Además, 4,4★ con más de 900 reseñas en Google (oct. 2026).</p>
+   <p class="enl"><a href="https://mangolatinogrill.com" target="_blank" rel="noopener">mangolatinogrill.com <span aria-hidden="true">↗</span></a></p>
   </div>
   <div class="vis"><picture><source media="(min-width:900px)" srcset="/img/mango-mesa-v.jpg" width="1000" height="1333"><img class="cub" src="/img/mango-mesa.jpg" alt="Platos venezolanos de Mango Latino Grill" width="1400" height="1050" loading="lazy"></picture></div>
  </article>
@@ -325,7 +332,8 @@ footer>.dr{position:relative;z-index:2}
    <h4>Lo que encontré</h4><p>Un restaurante cubano sin identidad de marca, sin recetas ni procesos, y descuidado.</p>
    <h4>Lo que construí</h4><p>Una marca que la gente reconoce: colores, tipografía y una voz, «The Real Cuban». Detrás, recetas, procesos y sistemas. Reservas, app con puntos, catering y noches de salsa en vivo.</p>
    <div class="total"><div><b>+25 %</b><span>crecimiento estimado de ventas desde que lo tomamos</span></div><div><b>5,0★</b><span>calificación del catering en ezCater</span></div></div>
-   <p class="mono fuente">Además, 4,5★ con cerca de 1.000 reseñas en Google (oct. 2026).</p>
+   <p class="mono fuente">Crecimiento de ventas: estimado propio. Además, 4,5★ con cerca de 1.000 reseñas en Google (oct. 2026).</p>
+   <p class="enl"><a href="https://thecubandiner.com" target="_blank" rel="noopener">thecubandiner.com <span aria-hidden="true">↗</span></a></p>
   </div>
   <div class="vis v-verde"><img src="/img/cuban-campana.jpg" alt="Pieza de la campaña The Real Cuban de The Cuban Diner, con un sándwich cubano" width="900" height="1125" loading="lazy"></div>
  </article>
@@ -335,9 +343,10 @@ footer>.dr{position:relative;z-index:2}
    <div class="ident"><img src="/img/logos/tuganga.png" alt="" width="240" height="240"></div>
    <h3 style="margin-top:var(--s3)">TuGanga</h3><p class="mono meta">Venezuela · Desde 2014 · Fundador</p>
    <h4>Lo que encontré</h4><p>2014. Una crisis, unas cosas para vender en la casa y una cuenta de Instagram.</p>
-   <h4>Lo que construí</h4><p>Seis marcas por categoría que pasan del millón de seguidores sin pagar publicidad. Un marketplace que reconstruí desde cero en 2026 para web, iPhone y Android. Y una puerta nueva: la gente puede buscar y publicar en TuGanga desde ChatGPT y Claude.</p>
+   <h4>Lo que construí</h4><p>Seis marcas por categoría que pasan del millón de seguidores sin pagar publicidad. Un marketplace que reconstruí desde cero en 2026 para web, iPhone y Android. Y una puerta nueva: la gente puede buscar y publicar en TuGanga desde Claude, y buscar desde ChatGPT.</p>
    <div class="total"><div><b>1M+</b><span>seguidores sumados en seis cuentas</span></div><div><b>75.000+</b><span>avisos publicados desde 2014</span></div></div>
    <p class="mono fuente">Base de datos de TuGanga e Instagram, dic. 2026. Además, más de 42.000 cuentas y más de 13.000 precios de carros registrados desde 2019.</p>
+   <p class="enl"><a href="https://tuganga.com" target="_blank" rel="noopener">tuganga.com <span aria-hidden="true">↗</span></a><a href="https://apps.apple.com/app/id6819786712" target="_blank" rel="noopener">App Store <span aria-hidden="true">↗</span></a><a href="https://play.google.com/store/apps/details?id=com.tuganga" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a></p>
   </div>
   <div class="vis v-tg"><div class="navb"><div class="bar"><i></i><i></i><i></i><span>tuganga.com</span></div><img src="/img/tuganga.jpg" alt="Portada de TuGanga con avisos destacados, precios difuminados" width="1280" height="800" loading="lazy"></div>
    <div class="chat" lang="es" aria-label="Ejemplo: publicar en TuGanga desde un asistente de IA">
@@ -346,6 +355,7 @@ footer>.dr{position:relative;z-index:2}
     <p class="msg a">Claro. Ya tengo la marca, el modelo, el año y tus fotos. Esta es la vista previa:</p>
     <div class="prev"><div class="th">G</div><div><b>Moto · Valencia</b><small>4 fotos · revisada por una persona</small></div><div class="pub">Publicar</div></div>
    </div>
+  </div>
  </article>
 
  <article class="tarjeta">
@@ -353,9 +363,10 @@ footer>.dr{position:relative;z-index:2}
    <div class="ident"><img src="/img/logos/restrue.svg" alt="" width="40" height="40"></div>
    <h3 style="margin-top:var(--s3)">Restrue</h3><p class="mono meta">Georgia · Desde 2026 · Fundador · En beta</p>
    <h4>Lo que encontré</h4><p>Mis dos restaurantes: montañas de facturas de proveedores y ninguna forma rápida de ver qué había subido de precio.</p>
-   <h4>Lo que construí</h4><p>Le tomas una foto a una factura y Restrue la lee, aprende de cada proveedor, avisa cuando algo sube de precio y responde preguntas sobre tus propios números. Se usa en mis dos restaurantes. La app de iPhone está en la App Store.</p>
+   <h4>Lo que construí</h4><p>Le tomas una foto a una factura y Restrue la lee, aprende de cada proveedor, avisa cuando algo sube de precio y responde preguntas sobre tus propios números. Se usa en mis dos restaurantes. La app está en la App Store y en Google Play.</p>
    <div class="total"><div><b>2.000+</b><span>facturas registradas en mis restaurantes</span></div><div><b>2</b><span>restaurantes que lo usan hoy</span></div></div>
    <p class="mono fuente">Restrue, nov. 2026. Busco restaurantes piloto.</p>
+   <p class="enl"><a href="https://apps.apple.com/us/app/restrue/id6827547565" target="_blank" rel="noopener">App Store <span aria-hidden="true">↗</span></a><a href="https://play.google.com/store/apps/details?id=com.restrue.app" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a></p>
   </div>
   <div class="vis v-teal">
    <div class="demo" data-step="3" id="demo"><div class="tel" lang="es"><div class="scr">
@@ -391,8 +402,21 @@ footer>.dr{position:relative;z-index:2}
   <div><h3>Operación</h3><p>Formar y dirigir equipos: contratación, entrenamiento, recetas, calidad y costos, en dos restaurantes de conceptos distintos.</p><span class="pr">2 restaurantes, dueño y operador</span></div>
   <div><h3>Marketing y crecimiento</h3><p>Marca, contenido, promociones, correo y SMS, delivery, catering y pedidos directos.</p><span class="pr">1M+ seguidores sumados, sin publicidad pagada</span></div>
   <div><h3>Producto e IA</h3><p>De la idea a la App Store: un marketplace, IA que lee facturas, asistentes que publican avisos y automatizaciones para otras empresas.</p><span class="pr">TuGanga · Restrue · AIMA Nexus</span></div>
-  <div><h3>Finanzas y negocios</h3><p>Contaduría y gerencia de empresas: flujo de caja, valoración, y compra y reconstrucción de negocios.</p><span class="pr">2 compras · 1 venta</span></div>
+  <div><h3>Finanzas y negocios</h3><p>Contaduría y gerencia de empresas: flujo de caja, crédito, valoración, y compra y reconstrucción de negocios.</p><span class="pr">2 compras · 1 venta</span></div>
  </div>
+ <article class="tarjeta">
+  <div class="tx">
+   <span class="mono">Gestión de restaurantes</span>
+   <h3 style="margin-top:var(--s3)">Con los números en la mano.</h3>
+   <h4>Cocina y equipo</h4><p>Contratar, entrenar y liderar a la gente que lo hace posible. Recetas estándar y rutinas diarias, para que la comida salga igual un martes tranquilo que un sábado lleno.</p>
+   <h4>Costos y proveedores</h4><p>Facturas de proveedores registradas y precios vigilados por proveedor, para ver una subida antes de que se coma el margen. Ese es el problema que Restrue nació para resolver.</p>
+   <h4>Canales de venta</h4><p>Salón, delivery, catering, pedidos en línea directos con puntos de lealtad, y nuestras propias listas de correo y SMS.</p>
+   <h4>Crédito y capital</h4><p>Conozco por dentro el sistema de crédito de Estados Unidos: cómo construir crédito personal y empresarial, y cómo usarlo para acceder a capital. En un restaurante, eso es lo que paga una remodelación, equipos nuevos o una temporada floja.</p>
+   <div class="total"><div><b>800+</b><span>puntaje de crédito personal</span></div><div><b>2</b><span>restaurantes que dirijo hoy</span></div></div>
+   <p class="mono fuente">Puntaje de crédito: dato propio, dic. 2026.</p>
+  </div>
+  <div class="vis"><picture><source media="(min-width:900px)" srcset="/img/cuban-mesa-v.jpg" width="630" height="1050"><img class="cub" src="/img/cuban-mesa.jpg" alt="Platos cubanos en The Cuban Diner" width="1400" height="1050" loading="lazy"></picture></div>
+ </article>
 </div></section>
 
 <section class="sec"><div class="w"><div class="frase">
@@ -416,16 +440,16 @@ footer>.dr{position:relative;z-index:2}
  <div class="arriba"><div class="w">
   <i class="dr" style="width:56px;margin:0 auto var(--s4)"></i>
   <h2>Construyamos.</h2>
-  <p class="lead">Si construyes, inviertes, tienes restaurantes o quieres sumarte al equipo, me gustaría saber de ti.</p>
-  <div class="acts"><a class="btn lt" href="mailto:namso92@gmail.com">Escríbeme <span aria-hidden="true">→</span></a><a class="ul" href="https://www.linkedin.com/in/osmanmedinaomana/" rel="noopener">LinkedIn</a></div>
+  <p class="lead">Si construyes, inviertes, diriges restaurantes o quieres sumarte al equipo, me gustaría saber de ti.</p>
+  <div class="acts"><a class="btn lt" href="mailto:namso92@gmail.com">Escríbeme <span aria-hidden="true">→</span></a><a class="ul" href="https://www.linkedin.com/in/osmanmedinaomana/" target="_blank" rel="noopener">LinkedIn</a></div>
   <div class="correo"><code id="correo">namso92@gmail.com</code><button class="copiar" type="button" data-copiar>Copiar</button></div>
   <p class="mono" id="aviso" aria-live="polite"></p>
  </div></div>
- <img class="retrato" src="/img/osman-retrato.webp" alt="" width="907" height="1269" loading="lazy">
+ <figure class="cierre"><picture><source media="(max-width:699px)" srcset="/img/osman-restrue-c.jpg" width="900" height="900"><img src="/img/osman-restrue.jpg" alt="Osman Medina en un restaurante" width="1400" height="933" loading="lazy"></picture></figure>
  <i class="dr" aria-hidden="true"></i>
  <div class="base">
   <a class="lk" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="M25 8a17 17 0 0 1 17 17v34a17 17 0 0 1-34 0V25A17 17 0 0 1 25 8Zm0 12a5.5 5.5 0 0 0-5.5 5.5v33a5.5 5.5 0 0 0 11 0v-33A5.5 5.5 0 0 0 25 20Z"/><path fill="#fff" d="M48 76V8h14l8 34 8-34h14v68H81V36l-7 29h-8l-7-29v40Z"/><rect x="8" y="83" width="84" height="5" fill="#E8A820"/><rect x="8" y="92" width="84" height="5" fill="#E8A820"/></svg><b>Osman Medina</b></a>
-  <div class="prensa"><span class="mono">Apareció en</span><a href="https://canvasrebel.com/meet-osman-medina-omana/" rel="noopener">CanvasRebel, 2022</a><span class="b">Guasacaca House, 2026</span></div>
+  <div class="prensa"><span class="mono">Apareció en</span><a href="https://canvasrebel.com/meet-osman-medina-omana/" target="_blank" rel="noopener">CanvasRebel, 2022</a><span class="b">Guasacaca House, 2026</span></div>
   <span class="mono">Del cero al resultado. · © 2026</span>
  </div>
 </footer>
